@@ -21,7 +21,7 @@ The chip is small. You will train the model, **build your own quantiser** to mak
 
 > **.**
 
-**Find your team number in `TEAMS.csv`.** Your data is made from that number, so always use your own number.
+**Team number: 25.** The data is made from that number, so always use it.
 
 ---
 
