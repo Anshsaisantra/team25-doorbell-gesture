@@ -1,0 +1,6 @@
+.venv/
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
+report_answers_Q1-Q13.md
+TEAMS.csv
